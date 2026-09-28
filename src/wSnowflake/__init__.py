@@ -30,6 +30,7 @@ from wSnowflake.builders import QueryBuilder
 from wSnowflake.core.connection import ConnectionManager
 from wSnowflake.core.repository import WSnowflake
 from wSnowflake.core.sync import TableSync
+from wSnowflake.models.forensic import ForensicModel
 from wSnowflake.exceptions import (
     ConnectionError,
     OperationError,
@@ -40,13 +41,14 @@ from wSnowflake.exceptions import (
     WSnowflakeError,
 )
 
-__version__ = "1.0.0"
+__version__ = "1.1.0"
 
 __all__ = [
     "WSnowflake",
     "QueryBuilder",
     "ConnectionManager",
     "TableSync",
+    "ForensicModel",
     "WSnowflakeError",
     "ConnectionError",
     "QueryError",
