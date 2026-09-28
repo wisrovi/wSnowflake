@@ -7,8 +7,13 @@ from .connection import ConnectionManager
 class WSnowflake:
     """Main ORM class for Snowflake database operations."""
 
-    def __init__(self, connection_manager: Optional[ConnectionManager] = None):
+    def __init__(
+        self,
+        connection_manager: Optional[ConnectionManager] = None,
+        forensic: bool = False,
+    ):
         self._cm = connection_manager or ConnectionManager.get_instance()
+        self.forensic = forensic
 
     @property
     def connection_manager(self) -> ConnectionManager:
